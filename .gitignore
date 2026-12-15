@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+*.txt
+.env*
+*.wav
+*.mp3
+node_modules/
+exchange/
+.DS_Store
+*.log
