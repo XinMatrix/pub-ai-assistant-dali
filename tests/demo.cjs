@@ -14,7 +14,7 @@ const {chromium}=require('playwright');
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('external '+r.url())});
   page.setDefaultTimeout(4000);
-  const go=()=>page.goto(pathToFileURL(path.resolve(__dirname,'../index.html')).href);
+  const go=()=>page.goto(pathToFileURL(path.resolve(__dirname,'../handoff.html')).href);
   const click=async name=>page.getByRole('button',{name,exact:true}).click();
   const see=async s=>assert.ok((await page.locator('body').innerText()).includes(s),s);
   const shot=async n=>{
